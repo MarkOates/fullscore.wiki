@@ -1,0 +1,10 @@
+```
+GridCoordinate
+  staff_id
+  GridHorizontalCoordinate
+    barline_num
+    BeatCoordinate
+      beat_num
+      sub_beat_numerator
+      sub_beat_denominator
+```
