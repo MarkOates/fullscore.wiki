@@ -7,4 +7,5 @@ GridCoordinate
       beat_num
       sub_beat_numerator
       sub_beat_denominator
+      get_x_offset()
 ```
